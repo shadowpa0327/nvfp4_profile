@@ -1,0 +1,5 @@
+# Skip large sweep outputs for now — track scripts + README only.
+results/
+*.pyc
+__pycache__/
+.DS_Store
